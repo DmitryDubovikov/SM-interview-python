@@ -1,0 +1,17 @@
+*Core Python Concepts
+Data structures (e.g., dictionaries and their time/space complexity)
+Python generators
+Python Global Interpreter Lock (GIL)
+
+*Intermediate to Advanced Python
+Memory usage and performance-related behavior
+Pipeline implementation in Python
+
+*Systems Design / API Design
+API implementation
+Differences between stateful and stateless API designs
+REST API experience and conceptual understanding
+
+*Concurrency and Parallelism
+Conceptual and practical differences between concurrency and parallelism
+Experience handling parallel processes or asynchronous tasks in Python"
